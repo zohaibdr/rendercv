@@ -10,12 +10,12 @@ uv run --frozen --all-extras rendercv render resume/Zohaib_Aftab_CV.yaml \
   --output-folder "$render_dir" \
   --dont-generate-png --dont-generate-markdown --dont-generate-html
 
-mapfile -d '' pdfs < <(find "$render_dir" -maxdepth 1 -type f -name '*.pdf' -print0)
-if [[ ${#pdfs[@]} -ne 1 || ! -s "${pdfs[0]}" ]]; then
+pdf=$(find "$render_dir" -maxdepth 1 -type f -name '*.pdf' -print -quit)
+if [[ -z "$pdf" || ! -s "$pdf" ]] || [[ $(find "$render_dir" -maxdepth 1 -type f -name '*.pdf' | wc -l | tr -d ' ') -ne 1 ]]; then
   echo 'Expected one nonempty PDF from the latest YAML.' >&2
   exit 1
 fi
-mv "${pdfs[0]}" resume/Zohaib_Aftab_CV.pdf
+mv "$pdf" resume/Zohaib_Aftab_CV.pdf
 
 # Remove obsolete personal CV PDFs only after the replacement succeeds.
 if [[ -d resume/rendercv_output ]]; then

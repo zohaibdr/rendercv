@@ -1,0 +1,185 @@
+# yaml-language-server: $schema=../../schema.json
+cv:
+  name: Zohaib Aftab, Ph.D.
+  headline: Software Engineer | Production AI & Platform Systems
+  location: Canada
+  email: zohaib@live.fr
+  phone: '+1 438 451 9966'
+  sections:
+    Summary:
+      - >-
+        Hands-on software engineer and AI architect with 10+ years of experience designing, debugging, and
+        operating production Python systems. I build API services and AI applications that are observable,
+        measurable, and maintainable under real use, with experience in FastAPI, SQLAlchemy, Kubernetes,
+        CI/CD, hybrid retrieval, and evaluation. At Synechron, I lead an 8-person engineering team, set
+        technical direction and quality standards, and coach engineers. Microsoft Certified AI Apps and
+        Agents Developer and Claude Certified Architect; Ph.D. in robotics.
+    Experience:
+      - company: Synechron
+        position: Specialist - Manager
+        location: Canada
+        start_date: 2024-09
+        end_date: present
+        summary: >-
+          Lead an 8-person engineering team in the Agentic Business Solutions unit, providing technical
+          direction and coaching while remaining hands-on with production AI systems; previously delivered
+          solutions for U.S. Bank as an individual contributor.
+        highlights:
+          - >-
+            Delivered a production knowledge assistant for U.S. Bank that combines Confluence content, SQL
+            databases, and Swagger API definitions in one natural-language interface. The system serves 600
+            internal users, cuts API discovery time by 90%, and saves over $1M annually.
+          - >-
+            Implemented asynchronous FastAPI services with SQLAlchemy, connection pooling, REST and WebSocket
+            APIs, then deployed them on Kubernetes with horizontal pod autoscaling to handle concurrent demand.
+          - >-
+            Instrumented structured logs and request trace IDs to diagnose failures and latency across the
+            stack. Used hybrid BM25/vector retrieval with source-grounded answers and tracked accuracy,
+            groundedness, recall, and response time.
+          - >-
+            Defined standards for code quality, MLOps, and AI reliability; established testing playbooks,
+            reference architectures, and evaluation pipelines while mentoring engineers on technical problem
+            solving and project planning for financial-services clients.
+          - >-
+            Lead a 10-person client delivery team developing agentic workflows for customer and back-office
+            operations at a major U.S. consumer financial-services firm.
+      - company: B-yond
+        position: Senior Data Scientist
+        location: Montreal, Canada
+        start_date: 2023-10
+        end_date: 2024-09
+        highlights:
+          - >-
+            Developed a low-latency RAG application over 50,000+ pages of technical documentation and a
+            PostgreSQL database, reaching over 90% precision and recall; collaborated with architecture and
+            frontend teams to deliver it to internal users.
+          - >-
+            Implemented Spark and Databricks pipelines for Wi-Fi performance data and time-series QoS analysis;
+            used LDA and BERTopic on Jira tickets to identify themes and improve issue-resolution recommendations.
+      - company: Senarios LLC
+        position: Lead Data Scientist
+        location: Canada (remote)
+        start_date: 2023-03
+        end_date: 2023-09
+        highlights:
+          - >-
+            Led five machine-learning engineers delivering AI products for U.S. corporate clients and translated
+            client requirements into tailored technical solutions.
+      - company: National Center of Robotics and Automation
+        position: Research Data Scientist
+        location: Pakistan
+        start_date: 2018-07
+        end_date: 2023-06
+        highlights:
+          - >-
+            Managed cross-functional government projects with budgets exceeding $200,000, delivering two AI
+            products and securing three patents.
+          - >-
+            Developed and benchmarked a gait-event detection algorithm on 8 million+ data points across 3,398
+            walking cycles and 11+ hours of recordings, reaching 95% accuracy.
+      - company: 42 Agency
+        position: Business Intelligence Consultant (part-time)
+        location: Canada
+        start_date: 2022-10
+        end_date: 2023-04
+        highlights:
+          - >-
+            Improved marketing-mix model accuracy from 82.5% to 86.9% and reduced ROI prediction error by 10%
+            through machine-learning modeling, A/B testing, and holdout analysis.
+    Selected software build:
+      - >-
+        **Bayesian marketing-mix application:** Developed a Python/FastAPI and PyMC backend with a React
+        interface for marketing-attribution analysis and Monte Carlo sales-probability simulations. Deployed
+        with Docker, Azure Container Apps, and GitHub Actions.
+    Technical skills:
+      - label: Software engineering
+        details: Python, SQL, FastAPI, SQLAlchemy, REST and WebSocket APIs, React, GitHub Actions, GitLab CI/CD
+      - label: Production systems & diagnosis
+        details: Docker, Kubernetes, AKS, Rancher, Horizontal Pod Autoscaling, Structured Logging, Request Tracing,
+          Langfuse, LangSmith, MLflow, Datadog, Azure Monitor
+      - label: AI systems & evaluation
+        details: LLMs, RAG, LangGraph, LangChain, Hybrid BM25/Vector Search, Evaluation Pipelines, Ragas, DeepEval,
+          Accuracy, Groundedness, Precision/Recall, Latency
+      - label: Data & machine learning
+        details: PostgreSQL, MSSQL, Apache Spark, Databricks, Pandas, NumPy, scikit-learn, TensorFlow, PyMC,
+          Time-Series Analysis, NLP, A/B Testing, Holdout Analysis
+    Teaching & mentoring:
+      - >-
+        Teach in Johns Hopkins University's Certificate Program in Agentic AI, covering generative AI foundations,
+        agent design, evaluation, guardrails, and human oversight.
+      - >-
+        Data Science Mentor at Great Learning since 2024. Have completed over 200 mentoring hours and maintained
+        an overall rating of 4.8 out of 5 while supporting experienced professionals in UT Austin's PGP in Data
+        Science and Business Analytics.
+    Certifications:
+      - name: '[Microsoft Certified AI Apps and Agents Developer](https://learn.microsoft.com/en-ca/users/zohaibaftab-8809/credentials/23600eba6d1a5028)'
+        date: 2026
+      - name: '[Claude Certified Architect](https://www.credly.com/badges/9c703fa8-6e09-4598-89f9-21c395654a75/public_url)'
+        date: 2026
+    Education:
+      - institution: Université de Lyon
+        area: Robotics
+        degree: Ph.D.
+        location: France
+        date: 2012
+        highlights:
+          - Formulated humanoid balance recovery as a constrained-optimization problem and implemented it with quadratic programming and model predictive control.
+      - institution: École Centrale Nantes
+        area: Automation
+        degree: Master's
+        location: France
+        date: 2009
+  custom_connections:
+    - fontawesome_icon: linkedin
+      placeholder: LinkedIn
+      url: https://www.linkedin.com/in/drzohaib/
+    - fontawesome_icon: link
+      placeholder: Scalable ML Stack
+      url: https://zohaibdr.substack.com/
+design:
+  theme: sb2nov
+  page:
+    size: us-letter
+    top_margin: 0.6in
+    bottom_margin: 0.6in
+    left_margin: 0.65in
+    right_margin: 0.65in
+    show_top_note: false
+    show_footer: true
+  typography:
+    alignment: left
+    font_size:
+      body: 11pt
+      name: 24pt
+      headline: 10pt
+      connections: 9pt
+    line_spacing: 0.55em
+  header:
+    space_below_name: 0.15cm
+    space_below_headline: 0.15cm
+    space_below_connections: 0.3cm
+    connections:
+      display_urls_instead_of_usernames: false
+      show_icons: false
+  section_titles:
+    space_above: 0.35cm
+    space_below: 0.18cm
+  sections:
+    space_between_regular_entries: 0.3cm
+  entries:
+    date_and_location_width: 4.2cm
+    highlights:
+      space_between_items: 0.1cm
+  templates:
+    footer: 'NAME | PAGE_NUMBER / TOTAL_PAGES'
+    education_entry:
+      degree_column: null
+    experience_entry:
+      main_column: |-
+        **POSITION**
+        COMPANY -- LOCATION
+        SUMMARY
+        HIGHLIGHTS
+      date_and_location_column: DATE
+locale:
+  language: english

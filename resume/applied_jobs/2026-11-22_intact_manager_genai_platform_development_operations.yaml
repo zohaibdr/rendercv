@@ -1,0 +1,173 @@
+# yaml-language-server: $schema=../../schema.json
+cv:
+  name: Zohaib Aftab, Ph.D.
+  headline: Manager, GenAI Platform Development & Operations | AI Platform & Engineering Leader
+  location: Canada
+  email: zohaib@live.fr
+  phone: '+1 438 451 9966'
+  sections:
+    Summary:
+      - >-
+        Engineering leader with 10+ years of experience delivering production AI and data platforms across
+        financial services, technology, and robotics. I lead engineers while remaining hands-on with GenAI
+        platform architecture, LLM applications, AI agents, RAG, APIs, Kubernetes, CI/CD, observability,
+        and evaluation. Microsoft Certified AI Apps and Agents Developer and Claude Certified Architect;
+        Ph.D. in robotics and bilingual in French and English.
+    Experience:
+      - company: Synechron
+        position: Specialist - Manager
+        location: Canada
+        start_date: 2024-09
+        end_date: present
+        summary: >-
+          Leading an 8-person engineering team in Synechron's Agentic Business Solutions unit, providing
+          technical direction, coaching, and engineering guidance; previously delivered AI solutions for
+          U.S. Bank as an individual contributor.
+        highlights:
+          - >-
+            Scaled a 10-person client delivery team to identify, assess, and deliver agentic AI workflows
+            for customer and back-office operations at a major U.S. consumer financial services firm.
+          - >-
+            Delivered a production RAG assistant for U.S. Bank, integrating SQL, Swagger, Confluence, and
+            SharePoint. It serves 600 users, reduced API discovery time by 90%, and saves over $1M annually.
+          - >-
+            Engineered asynchronous FastAPI services on AKS/Kubernetes with autoscaling, structured logs,
+            and request tracing to support production diagnosis and reliable operations.
+          - >-
+            Established reusable engineering standards through a ServiceNow incident-resolution platform,
+            testing playbooks, reference architectures, and AI evaluation pipelines.
+          - >-
+            Designed a configurable document intelligence platform using Azure Document Intelligence and
+            LLMs, enabling new business lines through schema-based extraction without code changes.
+      - company: B-yond
+        position: Senior Data Scientist
+        location: Montreal, Canada
+        start_date: 2023-10
+        end_date: 2024-09
+        highlights:
+          - >-
+            Delivered an LLM retrieval application across 50,000+ pages of technical documentation and
+            PostgreSQL data, achieving over 90% precision and recall.
+          - >-
+            Developed Spark and Databricks pipelines on Azure and partnered with architecture and frontend
+            teams to deploy AI applications with CI/CD and MLflow model tracking.
+      - company: Senarios LLC
+        position: Lead Data Scientist
+        location: Canada (remote)
+        start_date: 2023-03
+        end_date: 2023-09
+        highlights:
+          - >-
+            Led five machine-learning engineers delivering AI products for U.S. corporate clients; worked
+            directly with clients to turn their needs into tailored technical solutions.
+      - company: National Center of Robotics and Automation
+        position: Research Data Scientist
+        location: Pakistan
+        start_date: 2018-07
+        end_date: 2023-06
+        highlights:
+          - >-
+            Managed cross-functional teams and $200K+ government project budgets, delivering two AI products
+            and securing three patents.
+          - >-
+            Validated a gait-event detection method at 95% accuracy across 3,398 walking cycles and more
+            than 8 million data points, benchmarking it against existing methods.
+      - company: 42 Agency
+        position: Business Intelligence Consultant (part-time)
+        location: Canada
+        start_date: 2022-10
+        end_date: 2023-04
+        highlights:
+          - >-
+            Improved marketing-mix model accuracy from 82.5% to 86.9% and reduced ROI prediction error by
+            10% through machine-learning modeling, A/B testing, and holdout analysis.
+    Technical skills:
+      - label: Leadership & platform engineering
+        details: Engineering Management, Team Development, Technical Direction, Stakeholder Management,
+          Platform Architecture, Reusable Services, Engineering Standards, Software Development Lifecycle
+      - label: Cloud, DevOps & operations
+        details: Azure, AKS, Kubernetes, Docker, FastAPI, REST and WebSocket APIs, GitHub Actions, GitLab
+          CI/CD, Autoscaling, Structured Logging, Request Tracing, Azure Monitor, Datadog, Langfuse
+      - label: GenAI & AI platforms
+        details: LLMs, AI Agents, LangGraph, LangChain, RAG, Azure Document Intelligence, Hybrid BM25/Vector
+          Search, AI Evaluation, Ragas, DeepEval, Data Governance
+      - label: Data & machine learning
+        details: Python, SQL, Apache Spark, Databricks, PostgreSQL, MSSQL, TensorFlow, MLflow, LangSmith
+    Certifications:
+      - name: '[AI Apps and Agents Developer](https://learn.microsoft.com/en-ca/users/zohaibaftab-8809/credentials/23600eba6d1a5028)'
+        date: 2026
+        summary: Microsoft Certified. Covers Azure AI solution planning, generative AI and agents, computer vision, text analysis, and information extraction.
+      - name: '[Claude Certified Architect](https://www.credly.com/badges/9c703fa8-6e09-4598-89f9-21c395654a75/public_url)'
+        date: 2026
+        summary: Anthropic certification covering agentic architecture, orchestration, tool design, MCP, and reliability.
+    Education:
+      - institution: Université de Lyon
+        area: Robotics
+        degree: Ph.D.
+        location: France
+        date: 2012
+        highlights:
+          - Humanoid balance recovery using constrained optimization, quadratic programming, and model predictive control.
+      - institution: École Centrale Nantes
+        area: Automation
+        degree: Master's
+        location: France
+        date: 2009
+    Leadership & mentoring:
+      - >-
+        Teach in Johns Hopkins University's Certificate Program in Agentic AI, covering generative AI
+        foundations, agent design, evaluation, guardrails, and human oversight.
+      - >-
+        Data Science Mentor at Great Learning since 2024; delivered over 200 hours of mentoring with an
+        overall rating of 4.8 out of 5.
+  custom_connections:
+    - fontawesome_icon: linkedin
+      placeholder: LinkedIn
+      url: https://www.linkedin.com/in/drzohaib/
+design:
+  theme: sb2nov
+  page:
+    size: us-letter
+    top_margin: 0.6in
+    bottom_margin: 0.6in
+    left_margin: 0.65in
+    right_margin: 0.65in
+    show_top_note: false
+    show_footer: true
+  typography:
+    alignment: left
+    font_size:
+      body: 11pt
+      name: 24pt
+      headline: 10pt
+      connections: 9pt
+    line_spacing: 0.55em
+  header:
+    space_below_name: 0.15cm
+    space_below_headline: 0.15cm
+    space_below_connections: 0.3cm
+    connections:
+      display_urls_instead_of_usernames: false
+      show_icons: false
+  section_titles:
+    space_above: 0.35cm
+    space_below: 0.18cm
+  sections:
+    space_between_regular_entries: 0.3cm
+  entries:
+    date_and_location_width: 4.2cm
+    highlights:
+      space_between_items: 0.1cm
+  templates:
+    footer: 'NAME | PAGE_NUMBER / TOTAL_PAGES'
+    education_entry:
+      degree_column: null
+    experience_entry:
+      main_column: |-
+        **POSITION**
+        COMPANY -- LOCATION
+        SUMMARY
+        HIGHLIGHTS
+      date_and_location_column: DATE
+locale:
+  language: english

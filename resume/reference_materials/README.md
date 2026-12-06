@@ -4,7 +4,7 @@ Keep full resumes, program brochures, and supporting career notes here. Read [CV
 
 | Folder | Contents |
 | --- | --- |
-| `resumes/` | Original resumes: `Resume_ZA.docx`, `Resume_ZA2.pdf`, and `Resume_ZA_full.docx` |
+| `resumes/` | Original resumes: `Resume_ZA.docx`, `Resume_ZA2.pdf`, and `Resume_ZA_full.docx`; LinkedIn profile export: `Linkedin Profile.pdf` |
 | `programs/` | `certificate-program-agentic-ai.pdf`: Johns Hopkins University Certificate Program in Agentic AI, a 14-week online program with Great Learning as program partner |
 | `notes/` | `Introduction text.txt` and `quick project overview.rtf` |
 

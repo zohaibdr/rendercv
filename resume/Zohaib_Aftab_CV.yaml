@@ -8,37 +8,37 @@ cv:
   sections:
     Summary:
       - >-
-        AI architect and data scientist with 10+ years of experience across industry and research. Designs
-        and deploys enterprise AI, machine learning, and generative AI solutions on Azure. Combines hands-on
-        engineering with reference architecture design, cross-functional technical leadership, and MLOps/LLMOps
-        practices. Ph.D. in robotics; bilingual in French and English.
+        AI architect and data scientist with 10+ years of experience across industry and research. I design
+        and deploy enterprise AI, machine learning, and generative AI solutions across cloud and
+        containerized environments. I combine hands-on engineering and architecture with team leadership,
+        coaching, and MLOps/LLMOps practices. I am a Microsoft Certified AI
+        Apps and Agents Developer and hold Anthropic's Claude Certified Architect certification. Ph.D. in
+        robotics; bilingual in French and English.
     Experience:
       - company: Synechron
-        position: Specialist - AI
+        position: Specialist - Manager
+        location: Canada
         start_date: 2024-09
         end_date: present
-        summary: AI solution architecture and delivery for US Bank wealth and asset management.
+        summary: >-
+          Leading an 8-person engineering team in Synechron's Agentic Business Solutions unit, providing
+          technical direction and coaching; previously delivered AI solutions for U.S. Bank as an
+          individual contributor.
         highlights:
           - >-
-            Led a production generative AI assistant integrating SQL, Swagger API references, Confluence,
-            and SharePoint through retrieval-augmented generation (RAG). Adopted by 600 users, it reduced
-            API discovery time by 90% and saved over $1M in annual operating costs.
+            Built a 10-person client delivery team to identify, assess, and develop agentic AI workflows
+            for customer and back-office operations at a major U.S. consumer financial services firm.
           - >-
-            Designed Python microservices with async FastAPI, SQLAlchemy, and connection pooling; deployed
-            on Azure Kubernetes Service (AKS) with horizontal pod autoscaling.
+            Delivered AI for wealth management, treasury, and API platforms at U.S. Bank. Built a production
+            RAG assistant integrating SQL, Swagger, Confluence, and SharePoint; adopted by 600 users, it
+            reduced API discovery time by 90% and saved over $1M in annual operating costs.
           - >-
-            Architected a ServiceNow incident resolution platform with defined service boundaries, reusable
-            interfaces, and validation schemas, enabling engineering teams to integrate their data sources.
-          - >-
-            Delivered LangGraph multi-agent workflows across Salesforce, SharePoint, and Confluence. Combined
-            hybrid search with source-grounded answers and evaluated accuracy, groundedness, recall, and
-            latency.
+            Built async FastAPI services on AKS and delivered LangGraph workflows across Salesforce,
+            SharePoint, and Confluence, plus a ServiceNow incident resolution platform with reusable
+            interfaces for integrating data sources.
           - >-
             Architected a document intelligence platform with Azure Document Intelligence and LLMs, using
             configuration-driven extraction schemas to support new business lines without code changes.
-          - >-
-            Establish reference architectures and testing playbooks, mentor engineers, and support pre-sales
-            solution design and technical proposals. Responsibilities include system design and data governance.
       - company: B-yond
         position: Senior Data Scientist
         location: Montreal, Canada
@@ -54,6 +54,16 @@ cv:
           - >-
             Collaborated with architecture and frontend teams to deploy AI applications, using CI/CD pipelines
             and MLflow model tracking for reliable delivery.
+      - company: 42 Agency
+        position: Business Intelligence Consultant (part-time)
+        location: Canada
+        start_date: 2022-10
+        end_date: 2023-04
+        highlights:
+          - >-
+            Developed machine-learning marketing-mix models to optimize media spending, increasing
+            prediction accuracy from 82.5% to 86.9% and reducing ROI prediction error by 10%; partnered
+            on A/B testing and holdout analysis.
       - company: National Center of Robotics and Automation
         position: Research Data Scientist
         location: Pakistan
@@ -64,28 +74,38 @@ cv:
             Directed cross-functional teams on government projects with budgets exceeding $200,000, delivering
             2 commercial AI products and securing 3 patents.
           - >-
-            Built pipelines for 8 million+ data points spanning 11+ hours of sequential data; led temporal
-            CNN development in TensorFlow for human activity recognition.
+            Developed automatic gait-event detection with 95% accuracy across 3,398 walking cycles and
+            11+ hours of experimental data (8 million+ data points).
+          - >-
+            Developed a 1D temporal CNN in TensorFlow to classify six human activities from inertial sensor
+            data through extensive model development and evaluation.
     Technical skills:
-      - label: AI architecture & integration
-        details: Solution design, reference architectures, enterprise integration, Python
-          microservices, data governance, SDLC, Scrum
-      - label: Machine learning & generative AI
-        details: Deep learning (CNNs), LLMs, RAG, multi-agent systems, LangGraph, LangChain, MCP,
-          TensorFlow, scikit-learn, Azure Document Intelligence
-      - label: Cloud & data platforms
-        details: Azure, AKS, Docker, Kubernetes, FastAPI, SQLAlchemy, SQL, PostgreSQL, Apache Spark,
-          Databricks
-      - label: MLOps / LLMOps & observability
-        details: CI/CD, GitHub Actions, GitLab pipelines, MLflow, evaluation pipelines, Langfuse,
-          LangSmith, Lumenova
+      - label: Data science & quantitative analytics
+        details: Python, SQL, Pandas, NumPy, Scikit-learn, TensorFlow, Statistical Analysis,
+          Marketing-Mix Modeling, ROI Analysis, A/B Testing, Holdout Analysis, Time-Series Analysis,
+          Bayesian Modeling (PyMC)
+      - label: Data engineering & platforms
+        details: Apache Spark, Databricks, PostgreSQL, MSSQL, Data Pipelines, Azure, FastAPI, Docker,
+          Kubernetes, AKS
+      - label: LLM, NLP & information extraction
+        details: LLMs, RAG, LangGraph, LangChain, LDA, BERTopic, Azure Document Intelligence,
+          Schema-Based Extraction, Hybrid Search, Vector Search, Model Evaluation
+      - label: Production & observability
+        details: CI/CD, GitHub Actions, GitLab Pipelines, MLflow, Langfuse, LangSmith, SQLAlchemy,
+          Data Governance
     Certifications:
       - name: '[Azure AI Apps and Agents Developer Associate](https://learn.microsoft.com/en-ca/users/zohaibaftab-8809/credentials/23600eba6d1a5028)'
         date: 2026
-        summary: Microsoft | Proctored exam (AI-103)
+        summary: |-
+          Microsoft | Proctored exam (AI-103).
+          The exam covers Azure AI solution planning, generative AI and agents, computer vision, text analysis,
+          and information extraction.
       - name: '[Claude Certified Architect - Foundations](https://www.credly.com/badges/9c703fa8-6e09-4598-89f9-21c395654a75/public_url)'
         date: 2026
-        summary: Anthropic | Proctored exam (CCA-F)
+        summary: |-
+          Anthropic | Proctored exam (CCA-F).
+          The exam covers agentic architecture and orchestration, tool design and MCP, Claude Code workflows,
+          prompt engineering and structured output, context management, and reliability.
     Education:
       - institution: Université de Lyon
         area: Robotics
@@ -118,7 +138,7 @@ cv:
       placeholder: LinkedIn
       url: https://www.linkedin.com/in/drzohaib/
 design:
-  theme: moderncv
+  theme: sb2nov
   page:
     size: us-letter
     top_margin: 0.6in
@@ -153,6 +173,8 @@ design:
       space_between_items: 0.1cm
   templates:
     footer: 'NAME | PAGE_NUMBER / TOTAL_PAGES'
+    education_entry:
+      degree_column: null
     experience_entry:
       main_column: |-
         **POSITION**
