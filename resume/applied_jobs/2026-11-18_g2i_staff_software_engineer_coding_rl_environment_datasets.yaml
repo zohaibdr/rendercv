@@ -1,0 +1,170 @@
+# yaml-language-server: $schema=../../schema.json
+cv:
+  name: Zohaib Aftab, Ph.D.
+  headline: Staff Software Engineer
+  location: Canada
+  email: zohaib@live.fr
+  phone: '+1 438 451 9966'
+  sections:
+    Summary:
+      - >-
+        Hands-on software engineer and AI architect with 10+ years building and evaluating production
+        systems. I develop and debug Python services, data workflows, and AI products, prioritizing clear
+        requirements, maintainable code, and measurable quality. At Synechron, I established testing
+        playbooks, reference architectures, and evaluation pipelines. My Ph.D. research modeled humanoid
+        balance recovery through constrained optimization, a rigorous foundation for decomposing problems
+        and validating solutions. I lead and coach engineers, and teach programming and AI with a focus on
+        clear explanations. Microsoft Certified AI Apps and Agents Developer; Claude Certified Architect.
+    Experience:
+      - company: Synechron
+        position: Specialist - Manager
+        location: Canada
+        start_date: 2024-09
+        end_date: present
+        summary: >-
+          Leading an 8-person engineering team, setting technical direction and coaching engineers while
+          staying hands-on; previously delivered U.S. Bank systems as an individual contributor.
+        highlights:
+          - >-
+            Built a production Python assistant for U.S. Bank, integrating SQL, Swagger specifications,
+            Confluence, SharePoint, Salesforce, earnings filings, and onboarding documents. It serves 600
+            users, cut API discovery time by 90%, and saved over $1M in annual operating costs.
+          - >-
+            Implemented asynchronous FastAPI services with SQLAlchemy and connection pooling, deployed on
+            Kubernetes with autoscaling; added structured logs and request trace IDs to diagnose issues
+            across the service. Combined BM25 and vector search, grounding answers in retrieved sources and
+            tracking accuracy, groundedness, recall, and latency.
+          - >-
+            Built LangGraph workflows across Salesforce, SharePoint, and Confluence, with evaluation
+            pipelines to measure performance. Established testing playbooks and reference architectures for
+            guarded AI-enabled coding, and architected a reusable ServiceNow incident-resolution platform
+            with defined service boundaries, abstract base classes, and data-validation schemas for new sources.
+      - company: B-yond
+        position: Senior Data Scientist
+        location: Montreal, Canada
+        start_date: 2023-10
+        end_date: 2024-09
+        highlights:
+          - >-
+            Built a RAG application over 50,000+ pages of technical documentation and PostgreSQL data,
+            achieving over 90% precision and recall; partnered with architecture and frontend teams to
+            deliver it to internal users.
+          - >-
+            Engineered Spark and Databricks pipelines for Wi-Fi performance data and time-series QoS
+            analysis; applied LDA and BERTopic to Orange Jira tickets to identify themes and recommend
+            issue-resolution paths.
+      - company: National Center of Robotics and Automation
+        position: Research Data Scientist
+        location: Pakistan
+        start_date: 2018-07
+        end_date: 2023-06
+        highlights:
+          - >-
+            Directed cross-functional government projects with budgets exceeding $200,000, delivering two
+            commercial AI products and securing three patents.
+          - >-
+            Developed and evaluated gait-event detection on 8 million+ data points across 3,398 walking
+            cycles and 11+ hours of recordings, reaching 95% accuracy and comparing results with existing
+            methods.
+          - >-
+            Built and tuned a TensorFlow 1D temporal CNN to classify six human activities from inertial-sensor
+            data, testing learning rates, filter sizes, and network depth.
+    Selected software builds:
+      - >-
+        **Bayesian marketing-mix application:** I built a Python/FastAPI and PyMC backend with a React
+        interface, using Monte Carlo simulation to estimate sales distributions and marketing ROI; deployed
+        with Docker, Azure Container Apps, and GitHub Actions.
+      - >-
+        **Retail analytics platform:** I built a Python/scikit-learn backend and React dashboard for K-Means/RFM
+        customer segmentation, ARIMA sales forecasts, and collaborative filtering, deployed with Azure
+        Functions, SQL Database, and Static Web Apps.
+    Technical skills:
+      - label: Software engineering
+        details: Python, SQL, FastAPI, SQLAlchemy, REST and WebSocket APIs, React, GitHub Actions, GitLab CI/CD, Docker, Kubernetes
+      - label: AI systems and evaluation
+        details: LLMs, LangGraph, RAG, hybrid BM25/vector search, evaluation pipelines, agent workflows, groundedness, precision/recall, tracing, observability
+      - label: Data science and modeling
+        details: Pandas, NumPy, scikit-learn, TensorFlow, PyMC, Apache Spark, Databricks, time series, NLP, statistical analysis, A/B testing, holdout analysis
+    Teaching & mentoring:
+      - >-
+        Teach in Johns Hopkins University's Certificate Program in Agentic AI, covering generative AI
+        foundations, single- and multi-agent design, evaluation, guardrails, and human oversight.
+      - >-
+        Data Science Mentor at Great Learning since 2024; have completed over 200 mentoring hours with an
+        overall rating of 4.8 out of 5. Mentor experienced professionals in UT Austin's PGP in Data Science
+        and Business Analytics, including Python, machine learning, model tuning, and deployment.
+      - >-
+        Assistant Professor at the University of Central Punjab (2013–2018): taught and mentored undergraduate
+        and graduate students in data science, machine learning, and computer programming.
+    Certifications:
+      - name: Microsoft Certified AI Apps and Agents Developer
+        date: 2026
+      - name: Claude Certified Architect
+        date: 2026
+    Education:
+      - institution: Université de Lyon
+        area: Robotics
+        degree: Ph.D.
+        location: France
+        date: 2012
+        highlights:
+          - Formulated humanoid balance recovery as a constrained optimization problem and implemented it with quadratic programming and model predictive control.
+      - institution: École Centrale Nantes
+        area: Automation
+        degree: Master's
+        location: France
+        date: 2009
+  custom_connections:
+    - fontawesome_icon: linkedin
+      placeholder: LinkedIn
+      url: https://www.linkedin.com/in/drzohaib/
+    - fontawesome_icon: link
+      placeholder: Scalable ML Stack
+      url: https://zohaibdr.substack.com/
+design:
+  theme: sb2nov
+  page:
+    size: us-letter
+    top_margin: 0.6in
+    bottom_margin: 0.6in
+    left_margin: 0.65in
+    right_margin: 0.65in
+    show_top_note: false
+    show_footer: true
+  typography:
+    alignment: left
+    font_size:
+      body: 11pt
+      name: 24pt
+      headline: 10pt
+      connections: 9pt
+    line_spacing: 0.55em
+  header:
+    space_below_name: 0.15cm
+    space_below_headline: 0.15cm
+    space_below_connections: 0.3cm
+    connections:
+      display_urls_instead_of_usernames: false
+      show_icons: false
+  section_titles:
+    space_above: 0.35cm
+    space_below: 0.18cm
+  sections:
+    space_between_regular_entries: 0.3cm
+  entries:
+    date_and_location_width: 4.2cm
+    highlights:
+      space_between_items: 0.1cm
+  templates:
+    footer: 'NAME | PAGE_NUMBER / TOTAL_PAGES'
+    education_entry:
+      degree_column: null
+    experience_entry:
+      main_column: |-
+        **POSITION**
+        COMPANY -- LOCATION
+        SUMMARY
+        HIGHLIGHTS
+      date_and_location_column: DATE
+locale:
+  language: english

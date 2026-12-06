@@ -1,0 +1,186 @@
+# yaml-language-server: $schema=../schema.json
+cv:
+  name: Zohaib Aftab, Ph.D.
+  headline: AI Architecture Specialist | Generative AI & Enterprise Solutions
+  location: Canada
+  email: zohaib@live.fr
+  phone: '+1 438 451 9966'
+  sections:
+    Summary:
+      - >-
+        AI architect and data scientist with 10+ years of experience across industry and research. I design
+        and deploy enterprise AI, machine learning, and generative AI solutions across cloud and
+        containerized environments. I combine hands-on engineering and architecture with team leadership,
+        coaching, and MLOps/LLMOps practices. I am a Microsoft Certified AI
+        Apps and Agents Developer and hold Anthropic's Claude Certified Architect certification. Ph.D. in
+        robotics; bilingual in French and English.
+    Experience:
+      - company: Synechron
+        position: Specialist - Manager
+        location: Canada
+        start_date: 2024-09
+        end_date: present
+        summary: >-
+          Leading an 8-person engineering team in Synechron's Agentic Business Solutions unit, providing
+          technical direction and coaching; previously delivered AI solutions for U.S. Bank as an
+          individual contributor.
+        highlights:
+          - >-
+            Built a 10-person client delivery team to identify, assess, and develop agentic AI workflows
+            for customer and back-office operations at a major U.S. consumer financial services firm.
+          - >-
+            Delivered AI for wealth management, treasury, and API platforms at U.S. Bank. Built a production
+            RAG assistant integrating SQL, Swagger, Confluence, and SharePoint; adopted by 600 users, it
+            reduced API discovery time by 90% and saved over $1M in annual operating costs.
+          - >-
+            Built async FastAPI services on AKS and delivered LangGraph workflows across Salesforce,
+            SharePoint, and Confluence, plus a ServiceNow incident resolution platform with reusable
+            interfaces for integrating data sources.
+          - >-
+            Architected a document intelligence platform with Azure Document Intelligence and LLMs, using
+            configuration-driven extraction schemas to support new business lines without code changes.
+      - company: B-yond
+        position: Senior Data Scientist
+        location: Montreal, Canada
+        start_date: 2023-10
+        end_date: 2024-09
+        highlights:
+          - >-
+            Built a RAG application over 50,000+ pages of technical documentation and PostgreSQL data,
+            achieving over 90% precision and recall.
+          - >-
+            Engineered Apache Spark and Databricks pipelines on Azure; developed time-series models for
+            Wi-Fi quality-of-service trends and LDA/BERTopic models for Orange's JIRA issue resolution.
+          - >-
+            Collaborated with architecture and frontend teams to deploy AI applications, using CI/CD pipelines
+            and MLflow model tracking for reliable delivery.
+      - company: 42 Agency
+        position: Business Intelligence Consultant (part-time)
+        location: Canada
+        start_date: 2022-10
+        end_date: 2023-04
+        highlights:
+          - >-
+            Developed machine-learning marketing-mix models to optimize media spending, increasing
+            prediction accuracy from 82.5% to 86.9% and reducing ROI prediction error by 10%; partnered
+            on A/B testing and holdout analysis.
+      - company: National Center of Robotics and Automation
+        position: Research Data Scientist
+        location: Pakistan
+        start_date: 2018-07
+        end_date: 2023-06
+        highlights:
+          - >-
+            Directed cross-functional teams on government projects with budgets exceeding $200,000, delivering
+            2 commercial AI products and securing 3 patents.
+          - >-
+            Developed automatic gait-event detection with 95% accuracy across 3,398 walking cycles and
+            11+ hours of experimental data (8 million+ data points).
+          - >-
+            Developed a 1D temporal CNN in TensorFlow to classify six human activities from inertial sensor
+            data through extensive model development and evaluation.
+    Technical skills:
+      - label: Data science & quantitative analytics
+        details: Python, SQL, Pandas, NumPy, Scikit-learn, TensorFlow, Statistical Analysis,
+          Marketing-Mix Modeling, ROI Analysis, A/B Testing, Holdout Analysis, Time-Series Analysis,
+          Bayesian Modeling (PyMC)
+      - label: Data engineering & platforms
+        details: Apache Spark, Databricks, PostgreSQL, MSSQL, Data Pipelines, Azure, FastAPI, Docker,
+          Kubernetes, AKS
+      - label: LLM, NLP & information extraction
+        details: LLMs, RAG, LangGraph, LangChain, LDA, BERTopic, Azure Document Intelligence,
+          Schema-Based Extraction, Hybrid Search, Vector Search, Model Evaluation
+      - label: Production & observability
+        details: CI/CD, GitHub Actions, GitLab Pipelines, MLflow, Langfuse, LangSmith, SQLAlchemy,
+          Data Governance
+    Certifications:
+      - name: '[Azure AI Apps and Agents Developer Associate](https://learn.microsoft.com/en-ca/users/zohaibaftab-8809/credentials/23600eba6d1a5028)'
+        date: 2026
+        summary: |-
+          Microsoft | Proctored exam (AI-103).
+          The exam covers Azure AI solution planning, generative AI and agents, computer vision, text analysis,
+          and information extraction.
+      - name: '[Claude Certified Architect - Foundations](https://www.credly.com/badges/9c703fa8-6e09-4598-89f9-21c395654a75/public_url)'
+        date: 2026
+        summary: |-
+          Anthropic | Proctored exam (CCA-F).
+          The exam covers agentic architecture and orchestration, tool design and MCP, Claude Code workflows,
+          prompt engineering and structured output, context management, and reliability.
+    Education:
+      - institution: Université de Lyon
+        area: Robotics
+        degree: Ph.D.
+        location: France
+        date: 2012
+        highlights:
+          - Humanoid balance recovery using constrained optimization, quadratic programming, and
+            model predictive control.
+      - institution: École Centrale Nantes
+        area: Automation
+        degree: Master's
+        location: France
+        date: 2009
+    Mentoring & writing:
+      - >-
+        Teach in Johns Hopkins University's Certificate Program in Agentic AI, covering generative AI
+        foundations, single-agent design, multi-agent systems, evaluation, guardrails, and human oversight.
+      - >-
+        Data Science Mentor at Great Learning since 2024. Mentor experienced professionals in UT Austin's
+        PGP in Data Science and Business Analytics, covering Python, data analysis, supervised and unsupervised
+        learning, ensemble methods, model tuning, and deployment.
+      - >-
+        Conducted over 200 hours of mentoring and maintained an overall rating of 4.8 out of 5.
+      - >-
+        Write [Scalable ML Stack](https://zohaibdr.substack.com/), a Substack newsletter sharing insights
+        on enterprise-grade software applications.
+  custom_connections:
+    - fontawesome_icon: linkedin
+      placeholder: LinkedIn
+      url: https://www.linkedin.com/in/drzohaib/
+design:
+  theme: sb2nov
+  page:
+    size: us-letter
+    top_margin: 0.6in
+    bottom_margin: 0.6in
+    left_margin: 0.65in
+    right_margin: 0.65in
+    show_top_note: false
+    show_footer: true
+  typography:
+    alignment: left
+    font_size:
+      body: 11pt
+      name: 24pt
+      headline: 10pt
+      connections: 9pt
+    line_spacing: 0.55em
+  header:
+    space_below_name: 0.15cm
+    space_below_headline: 0.15cm
+    space_below_connections: 0.3cm
+    connections:
+      display_urls_instead_of_usernames: false
+      show_icons: false
+  section_titles:
+    space_above: 0.35cm
+    space_below: 0.18cm
+  sections:
+    space_between_regular_entries: 0.3cm
+  entries:
+    date_and_location_width: 4.2cm
+    highlights:
+      space_between_items: 0.1cm
+  templates:
+    footer: 'NAME | PAGE_NUMBER / TOTAL_PAGES'
+    education_entry:
+      degree_column: null
+    experience_entry:
+      main_column: |-
+        **POSITION**
+        COMPANY -- LOCATION
+        SUMMARY
+        HIGHLIGHTS
+      date_and_location_column: DATE
+locale:
+  language: english
